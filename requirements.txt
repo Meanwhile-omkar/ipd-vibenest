@@ -1,0 +1,25 @@
+# Core scientific stack
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.14.0
+scikit-learn==1.6.1
+pyarrow==17.0.0
+joblib==1.4.2
+
+# Deep learning
+torch==2.2.2
+torchvision==0.17.2
+
+# Causal inference (Microsoft EconML)
+econml==0.16.0
+lightgbm==4.6.0
+sparse==0.18.0
+
+# Graph (optional — GCN fallback runs without this)
+# torch-geometric  -- install separately via:
+#   pip install torch-geometric
+networkx==3.4.2
+
+# Visualisation
+matplotlib==3.9.1
+seaborn>=0.13.0

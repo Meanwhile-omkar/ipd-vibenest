@@ -1,0 +1,5 @@
+config,pearson_r,spearman_r,rmse
+NoGNN_TLearner,0.8462,0.8576,0.007584
+NoGNN_DRLearner,0.9622,0.9466,0.003493
+WithGNN_TLearner,0.8285,0.8454,0.008188
+WithGNN_DRLearner,0.9541,0.9366,0.003827

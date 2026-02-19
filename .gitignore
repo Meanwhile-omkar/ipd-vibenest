@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+wheels/
+.installed.cfg
+lib/
+lib64/
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.claude/
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# Project: large binary artefacts (regenerate with run_pipeline.py)
+artifacts/*.npy
+artifacts/*.pt
+artifacts/*.parquet
+artifacts/*.pkl
+
+# Raw dataset (too large for GitHub; download from Kaggle)
+data/Instagram_Analytics.csv
+Instagram_Analytics.csv
+
+# Temp fix scripts (not needed for reproduction)
+fix_encoding.py
+fix2.py
+.dist/
+
+# Logs
+*.log
+
